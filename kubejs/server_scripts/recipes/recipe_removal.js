@@ -1114,7 +1114,6 @@ ServerEvents.recipes(event => {
         "minecraft:crafting_table",
         "minecraft:creeper_banner_pattern",
         "minecraft:crimson_hanging_sign",
-        "minecraft:crossbow",
         "minecraft:cyan_banner",
         "minecraft:cyan_dye_from_pitcher_plant",
         "minecraft:cyan_stained_glass",
