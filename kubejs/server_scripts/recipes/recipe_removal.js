@@ -1615,6 +1615,8 @@ ServerEvents.recipes(event => {
         "rusticdelight:yellow_dye_from_bell_pepper_yellow",
         "rusticdelight:yellow_dye_from_coffee_beans",
         "rusticdelight:cutting/wild_coffee",
+        "rusticdelight:cotton_seeds_from_cotton_seeds_bag",
+        "rusticdelight:cotton_seeds_bag_from_cotton_seeds",
 
         "shutter:azalea_shutter",
         "shutter:azure_shutter",

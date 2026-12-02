@@ -3,32 +3,45 @@
   "group": "infused_beverages",
   "ingredients": [
     {
-      "item": "spectrum:glass_peach",
-      "count": 8
+      "item": "firmalife:food/raw_honey",
+      "count": 2
     }
   ],
-  "min_fermentation_time_hours": 12,
   "fluid": {
-    "fluid": "minecraft:water"
+    "tag": "c:honey"
   },
   "tapping_item": "minecraft:glass_bottle",
+  "min_fermentation_time_hours": 24,
   "fermentation": {
-    "fermentation_speed_mod": 1.25,
+    "fermentation_speed_mod": 0.25,
     "effects": [
       {
-        "id": "spectrum:projectile_rebound",
+        "id": "minecraft:fire_resistance",
+        "base_duration": 9600,
+        "potency": [
+          {
+            "potency": 0
+          }
+        ]
+      },
+      {
+        "id": "minecraft:speed",
         "base_duration": 9600,
         "potency": [
           {
             "potency": 0
           },
           {
-            "min_alc": 5,
+            "min_alc": 20,
             "potency": 1
           },
           {
-            "min_alc": 8,
+            "min_alc": 25,
             "potency": 2
+          },
+          {
+            "min_alc": 30,
+            "potency": 3
           }
         ]
       },
@@ -37,17 +50,23 @@
         "base_duration": 9600,
         "potency": [
           {
-            "min_alc": 3,
-            "potency": 0
+            "min_alc": 25,
+            "min_thickness": 1.5
           },
           {
-            "min_alc": 6,
+            "min_alc": 25,
+            "min_thickness": 2.0,
             "potency": 1
+          },
+          {
+            "min_alc": 25,
+            "min_thickness": 2.5,
+            "potency": 2
           }
         ]
       },
       {
-        "id": "minecraft:weakness",
+        "id": "minecraft:slowness",
         "base_duration": 9600,
         "potency": [
           {
@@ -64,14 +83,14 @@
         ]
       },
       {
-        "id": "minecraft:nausea",
+        "id": "minecraft:blindness",
         "base_duration": 600,
         "potency": [
           {
             "min_thickness": 3
           },
           {
-            "min_alc": 9
+            "min_alc": 30
           }
         ]
       }
@@ -82,10 +101,19 @@
     "count": 4,
     "components": {
       "spectrum:infused_beverage": {
-        "color": 15573110,
-        "variant": "(w+)"
+        "color": 16757819,
+        "variant": "mead"
       }
     }
   },
-  "required_advancement": "spectrum:unlocks/food/glass_peach_titration"
+  "required_advancement": "spectrum:triggers/confirmed_drinking_age",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "spectrum:fluid_tag_empty",
+        "tag": "c:honey"
+      }
+    }
+  ]
 }

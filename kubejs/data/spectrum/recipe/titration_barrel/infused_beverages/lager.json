@@ -3,12 +3,16 @@
   "group": "infused_beverages",
   "ingredients": [
     {
-      "item": "tfc:food/wheat_grain",
+      "item": "tfc:food/barley_grain",
       "count": 6
     },
     {
-      "item": "minecraft:honey_bottle",
+      "tag": "c:drinks/honey",
       "count": 1
+    },
+    {
+      "item": "firmalife:ice_shavings",
+      "count": 3
     }
   ],
   "min_fermentation_time_hours": 4,
@@ -108,5 +112,11 @@
       }
     }
   },
-  "required_advancement": "spectrum:triggers/confirmed_drinking_age"
+  "required_advancement": "spectrum:triggers/confirmed_drinking_age",
+  "neoforge:conditions": [
+    {
+      "type": "spectrum:fluid_tag_empty",
+      "tag": "c:honey"
+    }
+  ]
 }

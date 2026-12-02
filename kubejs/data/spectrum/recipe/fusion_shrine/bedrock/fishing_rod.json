@@ -9,7 +9,7 @@
     "copy_nbt": true,
     "ingredients": [
         {
-            "item": "minecraft:fishing_rod"
+            "item": "tfc:metal/fishing_rod/black_steel"
         },
         {
             "item": "spectrum:bedrock_dust",

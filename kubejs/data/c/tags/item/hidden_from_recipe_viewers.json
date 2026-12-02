@@ -71,6 +71,17 @@
         "tfc:calcite",
         "#spectrum:bedrock_equipment",
         "#spectrum:bedrock_armor",
-        "caupona:fresh_wolfberry_leaves"
+        "caupona:fresh_wolfberry_leaves",
+        "spectrum:preservation_sensor",
+        "spectrum:bucket_of_koi",
+        "tfc:bucket/northern_pike",
+        "tfc:bucket/burbot",
+        "tfc:bucket/arctic_char",
+        "tfc:bucket/muksun",
+        "tfc:bucket/tilapia",
+        "tfc:bucket/spotted_gudgeon",
+        "tfc:bucket/peacock_bass",
+        "tfc:bucket/pacu",
+        "tfc:bucket/red_piranha"
     ]
 }

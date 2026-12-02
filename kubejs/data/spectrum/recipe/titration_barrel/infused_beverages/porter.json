@@ -3,11 +3,11 @@
   "group": "infused_beverages",
   "ingredients": [
     {
-      "item": "tfc:food/wheat",
+      "item": "tfc:food/wheat_grain",
       "count": 3
     },
     {
-      "item": "tfc:seeds/wheat",
+      "item": "tfc:food/barley_grain",
       "count": 2
     },
     {

@@ -1,18 +1,13 @@
 {
   "type": "spectrum:titration_barrel",
   "group": "infused_beverages",
-  "secret": true,
   "ingredients": [
     {
-      "item": "minecraft:crimson_fungus",
-      "count": 8
+      "item": "spectrum:fissure_plum",
+      "count": 6
     },
     {
-      "item": "minecraft:weeping_vines",
-      "count": 2
-    },
-    {
-      "item": "spectrum:clotted_cream",
+      "item": "minecraft:sugar",
       "count": 4
     }
   ],
@@ -25,7 +20,7 @@
     "fermentation_speed_mod": 0.25,
     "effects": [
       {
-        "id": "spectrum:lava_gliding",
+        "id": "minecraft:speed",
         "base_duration": 9600,
         "potency": [
           {
@@ -36,36 +31,39 @@
             "potency": 1
           },
           {
-            "min_alc": 25,
+            "min_alc": 28,
             "potency": 2
           },
           {
-            "min_alc": 30,
+            "min_alc": 36,
             "potency": 3
           }
         ]
       },
       {
-        "id": "minecraft:fire_resistance",
+        "id": "spectrum:swiftness",
         "base_duration": 9600,
         "potency": [
           {
             "min_alc": 25,
-            "min_thickness": 1.5
-          }
-        ]
-      },
-      {
-        "id": "minecraft:health_boost",
-        "base_duration": 9600,
-        "potency": [
+            "potency": 0
+          },
           {
-            "min_alc": 28
+            "min_alc": 25,
+            "potency": 1
+          },
+          {
+            "min_alc": 30,
+            "potency": 2
+          },
+          {
+            "min_alc": 35,
+            "potency": 3
           }
         ]
       },
       {
-        "id": "minecraft:slowness",
+        "id": "spectrum:vulnerability",
         "base_duration": 9600,
         "potency": [
           {
@@ -82,14 +80,14 @@
         ]
       },
       {
-        "id": "minecraft:blindness",
+        "id": "minecraft:nausea",
         "base_duration": 600,
         "potency": [
           {
             "min_thickness": 3
           },
           {
-            "min_alc": 9
+            "min_alc": 30
           }
         ]
       }
@@ -100,10 +98,10 @@
     "count": 4,
     "components": {
       "spectrum:infused_beverage": {
-        "color": 14173082,
-        "variant": "incubus_cream"
+        "color": 13255032,
+        "variant": "plum_liquor"
       }
     }
   },
-  "required_advancement": "spectrum:triggers/confirmed_drinking_age"
+  "required_advancement": "spectrum:unlocks/food/fissure_plum_titration"
 }

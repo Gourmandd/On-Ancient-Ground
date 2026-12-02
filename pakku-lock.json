@@ -6103,7 +6103,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "revelationary-neoforge-1.5.0+1.21.1.jar",
+                    "file_name": "revelationary-neoforge-1.5.2+1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -6111,20 +6111,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/eXrl5E3G/versions/vu3TKL73/revelationary-neoforge-1.5.0+1.21.1.jar",
-                    "id": "vu3TKL73",
+                    "url": "https://cdn.modrinth.com/data/eXrl5E3G/versions/775bsBpl/revelationary-neoforge-1.5.2+1.21.1.jar",
+                    "id": "775bsBpl",
                     "parent_id": "eXrl5E3G",
                     "hashes": {
-                        "sha512": "7780f4f07bd668a5139ea80a1de1629ff70a5c24d33ad882597cdc5e4e6b58ac936818b0440cefd69e92b8284fb5e45f8b679d852c8f390942a213bc35b18e26",
-                        "sha1": "e87eb734a2e549e73b91ad1dd0cfa024208e47cd"
+                        "sha512": "203a1d682ceac2da9183ba68f446a40d1ff7e18adfde103f93c77e4466f60408e46844ce4d2fbb9d0f30b1cfec49092235e1adc0ca0fbb2f68cce50fc6cf8ccb",
+                        "sha1": "b4a77518afdb87106b435c0a8c80874f7db60f95"
                     },
                     "required_dependencies": [],
-                    "size": 152687,
-                    "date_published": "2026-06-16T17:16:23.488519Z"
+                    "size": 152358,
+                    "date_published": "2026-09-06T17:51:18.282050Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "revelationary-neoforge-1.5.0+1.21.1.jar",
+                    "file_name": "revelationary-neoforge-1.5.2+1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -6132,16 +6132,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8259/338/revelationary-neoforge-1.5.0+1.21.1.jar",
-                    "id": "8259338",
+                    "url": "https://edge.forgecdn.net/files/8824/216/revelationary-neoforge-1.5.2+1.21.1.jar",
+                    "id": "8824216",
                     "parent_id": "656526",
                     "hashes": {
-                        "sha1": "e87eb734a2e549e73b91ad1dd0cfa024208e47cd",
-                        "md5": "60b32c5000a0bea3577bd9d5a3360e26"
+                        "sha1": "b4a77518afdb87106b435c0a8c80874f7db60f95",
+                        "md5": "d4b3ab00cb65aeed4b67907164355a21"
                     },
-                    "required_dependencies": [],
-                    "size": 152687,
-                    "date_published": "2026-06-16T17:19:33.227Z"
+                    "required_dependencies": [
+                        "306612"
+                    ],
+                    "size": 152358,
+                    "date_published": "2026-09-06T17:51:24.047Z"
                 }
             ]
         },
@@ -6877,7 +6879,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "spectrum-1.12.5-1.21.1-neo.jar",
+                    "file_name": "spectrum-1.13.0-1.21.1-neo.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -6885,20 +6887,24 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/3rc31Hgo/versions/cE3gyVDM/spectrum-1.12.5-1.21.1-neo.jar",
-                    "id": "cE3gyVDM",
+                    "url": "https://cdn.modrinth.com/data/3rc31Hgo/versions/prvg2sYK/spectrum-1.13.0-1.21.1-neo.jar",
+                    "id": "prvg2sYK",
                     "parent_id": "3rc31Hgo",
                     "hashes": {
-                        "sha512": "9505143ba60225e5139cb4fb22ee1d367b2c91e6c91894e25fba45a7a2eb28136b8f3ea95746c9d078691b878a1262bef139ba2dbeff2ed3c788f6b9ddeda47d",
-                        "sha1": "0d43836b52b8d267cb28d9a0b59bfab067f0f509"
+                        "sha512": "e78d8c2434893e32169f4072e47e68290033866b195c948b14f17d134c3e7d97ef79217ec282f5b0046a2475163206d2b5c1b12088ec5160082c722f38648cdc",
+                        "sha1": "32f86c9e952b697fd8402fb0b9dd177d54ecd990"
                     },
-                    "required_dependencies": [],
-                    "size": 91186708,
-                    "date_published": "2026-08-18T19:32:31.750974Z"
+                    "required_dependencies": [
+                        "vvuO3ImH",
+                        "eXrl5E3G",
+                        "692GClaE"
+                    ],
+                    "size": 107281304,
+                    "date_published": "2026-11-29T16:17:22.300262Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "spectrum-1.12.5-1.21.1-neo.jar",
+                    "file_name": "spectrum-1.13.0-1.21.1-neo.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -6906,20 +6912,23 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8679/750/spectrum-1.12.5-1.21.1-neo.jar",
-                    "id": "8679750",
+                    "url": "https://edge.forgecdn.net/files/9914/283/spectrum-1.13.0-1.21.1-neo.jar",
+                    "id": "9914283",
                     "parent_id": "556967",
                     "hashes": {
-                        "sha1": "0d43836b52b8d267cb28d9a0b59bfab067f0f509",
-                        "md5": "8fc77890b08e7255782755a2945c3edf"
+                        "sha1": "32f86c9e952b697fd8402fb0b9dd177d54ecd990",
+                        "md5": "40ae7317a3f3a5afc589baa8da2a7950"
                     },
                     "required_dependencies": [
+                        "309927",
+                        "306612",
                         "538392",
                         "656526",
-                        "309927"
+                        "348521",
+                        "341284"
                     ],
-                    "size": 91186708,
-                    "date_published": "2026-08-18T19:32:43.727Z"
+                    "size": 107281304,
+                    "date_published": "2026-11-29T16:16:19.293Z"
                 }
             ]
         },

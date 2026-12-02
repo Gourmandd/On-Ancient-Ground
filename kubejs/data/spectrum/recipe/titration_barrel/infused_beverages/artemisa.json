@@ -3,11 +3,11 @@
   "group": "infused_beverages",
   "ingredients": [
     {
-      "tag": "tfc:compost_browns",
-      "count": 2
+      "tag": "minecraft:saplings",
+      "count": 6
     },
     {
-      "tag": "tfc:compost_greens",
+      "item": "quark:moss_paste",
       "count": 2
     },
     {

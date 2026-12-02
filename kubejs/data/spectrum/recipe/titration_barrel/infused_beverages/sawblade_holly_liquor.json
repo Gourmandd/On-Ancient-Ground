@@ -3,29 +3,24 @@
   "group": "infused_beverages",
   "ingredients": [
     {
-      "item": "minecraft:honey_bottle",
+      "item": "spectrum:sawblade_holly_berry",
+      "count": 6
+    },
+    {
+      "item": "minecraft:sugar",
       "count": 4
     }
   ],
+  "min_fermentation_time_hours": 24,
   "fluid": {
     "fluid": "minecraft:water"
   },
   "tapping_item": "minecraft:glass_bottle",
-  "min_fermentation_time_hours": 24,
   "fermentation": {
     "fermentation_speed_mod": 0.25,
     "effects": [
       {
-        "id": "minecraft:fire_resistance",
-        "base_duration": 9600,
-        "potency": [
-          {
-            "potency": 0
-          }
-        ]
-      },
-      {
-        "id": "minecraft:speed",
+        "id": "spectrum:toughness",
         "base_duration": 9600,
         "potency": [
           {
@@ -36,32 +31,34 @@
             "potency": 1
           },
           {
-            "min_alc": 25,
+            "min_alc": 28,
             "potency": 2
           },
           {
-            "min_alc": 30,
+            "min_alc": 36,
             "potency": 3
           }
         ]
       },
       {
-        "id": "minecraft:strength",
+        "id": "minecraft:speed",
         "base_duration": 9600,
         "potency": [
           {
             "min_alc": 25,
-            "min_thickness": 1.5
+            "potency": 0
           },
           {
             "min_alc": 25,
-            "min_thickness": 2.0,
             "potency": 1
           },
           {
-            "min_alc": 25,
-            "min_thickness": 2.5,
+            "min_alc": 30,
             "potency": 2
+          },
+          {
+            "min_alc": 35,
+            "potency": 3
           }
         ]
       },
@@ -83,7 +80,7 @@
         ]
       },
       {
-        "id": "minecraft:blindness",
+        "id": "minecraft:nausea",
         "base_duration": 600,
         "potency": [
           {
@@ -101,10 +98,10 @@
     "count": 4,
     "components": {
       "spectrum:infused_beverage": {
-        "color": 16757819,
-        "variant": "mead"
+        "color": 13723654,
+        "variant": "sawblade_holly_liquor"
       }
     }
   },
-  "required_advancement": "spectrum:triggers/confirmed_drinking_age"
+  "required_advancement": "spectrum:unlocks/food/sawblade_holly_titration"
 }
