@@ -1,8 +1,0 @@
-{
-    "replace": false,
-    "values": [],
-    "remove": [
-        "minecraft:chest",
-        "minecraft:trapped_chest"
-    ]
-}

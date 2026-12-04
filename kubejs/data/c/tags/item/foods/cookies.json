@@ -1,9 +1,0 @@
-{
-    "replace": false,
-    "values": [
-        "spectrum:myceylon_cookie"
-    ],
-    "remove": [
-        "minecraft:cookie"
-    ]
-}

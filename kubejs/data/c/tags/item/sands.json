@@ -1,8 +1,0 @@
-{
-    "replace": false,
-    "values": [],
-    "remove": [
-        "minecraft:sand",
-        "minecraft:red_sand"
-    ]
-}

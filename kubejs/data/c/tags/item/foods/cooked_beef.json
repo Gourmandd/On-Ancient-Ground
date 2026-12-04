@@ -1,7 +1,0 @@
-{
-    "replace": true,
-    "values": [
-        "tfc:food/cooked_beef",
-        "farmersdelight:beef_patty"
-    ]
-}

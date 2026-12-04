@@ -1,9 +1,0 @@
-{
-    "replace": false,
-    "values": [
-        "#c:foods/cabbage"
-    ],
-    "remove": [
-        "farmersdelight:cabbage"
-    ]
-}

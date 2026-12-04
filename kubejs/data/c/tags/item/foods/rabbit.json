@@ -1,7 +1,0 @@
-{
-    "replace": true,
-    "values": [
-        "#c:foods/cooked_rabbit",
-        "#c:foods/raw_rabbit"
-    ]
-}
