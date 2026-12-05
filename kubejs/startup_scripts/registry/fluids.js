@@ -11,9 +11,4 @@ StartupEvents.registry('fluid', event => {
         .tint(0x746D89)
         .noBucket()
         .noBlock()
-
-    event.create(`${id}:garum`, 'thin')
-        .displayName('Garum')
-        .tint(0x321C0B)
-        .noBlock()
 })
