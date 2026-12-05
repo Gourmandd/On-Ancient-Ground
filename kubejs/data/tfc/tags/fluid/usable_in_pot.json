@@ -1,8 +1,0 @@
-{
-    "replace": false,
-    "values": [
-        "#caupona:boilable",
-        "create:chocolate",
-        "minecraft:flowing_milk"
-    ]
-}

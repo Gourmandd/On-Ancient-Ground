@@ -1,9 +1,0 @@
-{
-    "replace": false,
-    "values": [],
-    "remove": [
-        "#caupona:boilable",
-        "modpack:garum",
-        "create:tea"
-    ]
-}
