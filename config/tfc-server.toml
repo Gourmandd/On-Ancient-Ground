@@ -74,10 +74,10 @@
 		# [Requires MC Restart] If snow will slow players that move on top of it similar to soul sand or honey.
 		enableSnowSlowEntities = false
 		#
-		# [Requires MC Restart] The maximum number of snow blocks that can be placed when entering an unloaded chunk. Lower values = matches nearby loaded chunks better, but more lag when entering these chunks.
-		# Default: 64
+		# [Requires MC Restart] The maximum number of snow blocks that can be placed when entering an unloaded chunk. Higher values = matches nearby loaded chunks better, but more lag when entering these chunks.
+		# Default: 256
 		# Range: 0 ~ 256
-		snowMaxAccumulationOnUpdate = 16
+		snowMaxAccumulationOnUpdate = 256
 		#
 		# [Requires MC Restart] The number of game ticks between attempts at snow accumulation. Lower = faster accumulation, but more lag. Default: 80 Vanilla: 16
 		# Default: 80
@@ -88,6 +88,11 @@
 		# Default: 3
 		# Range: > 1
 		snowMeltMultiplier = 3
+		#
+		# The maximum number of chunks per tick that can run the weather catchup simulation.
+		# Default: 4
+		# Range: 1 ~ 16
+		snowMaxCatchUpChunksPerTick = 4
 
 	[blocks.plants]
 		#
