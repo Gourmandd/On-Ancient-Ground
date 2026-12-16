@@ -31,11 +31,5 @@ ServerEvents.recipes(event => {
 
         knapping(type, "tfc_hammer_time:ceramic/unfired_sledgehammer_head_mold", 1, ["  XXX", "    X", "X   X", "X    ", "XXX  "], `${type}/sledgehammer_head_mold`, true)
         knapping(type, "tfc_hammer_time:ceramic/unfired_excavator_head_mold", 1, ["XXXXX", "X   X", "X   X", "X   X", "X   X"], `${type}/excavator_head_mold`, true)
-
-        knapping(type, `${mod_id}:unfired_shaft`, 2, [" X X ", " X X ", " X X ", " X X ", " X X "], `${type}/shaft_vertical_2`, true)
-        knapping(type, `${mod_id}:unfired_shaft`, 3, ["X X X", "X X X", "X X X", "X X X", "X X X"], `${type}/shaft_vertical_3`, false)
-
-        knapping(type, `${mod_id}:unfired_shaft`, 2, ["     ", "XXXXX", "     ", "XXXXX", "     "], `${type}/shaft_horizontal_2`, true)
-        knapping(type, `${mod_id}:unfired_shaft`, 3, ["XXXXX", "     ", "XXXXX", "     ", "XXXXX"], `${type}/shaft_horizontal_3`, true)
     })
 })
