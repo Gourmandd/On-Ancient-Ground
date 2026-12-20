@@ -1,7 +1,0 @@
-{
-    "replace": true,
-    "values": [
-        "tfc:food/cherry",
-        "tfc:food/olive"
-    ]
-}
