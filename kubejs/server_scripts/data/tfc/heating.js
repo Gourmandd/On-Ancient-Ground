@@ -3,61 +3,6 @@ ServerEvents.recipes(event => {
 
     let datagen = Datagen(event).terraFirmaCraftRecipes()
 
-    const POWDERS = [
-        "bismuthinite",
-        "cassiterite",
-        "garnierite",
-        "hematite",
-        "limonite",
-        "magnetite",
-        "malachite",
-        "native_copper",
-        "tetrahedrite",
-        "native_gold",
-        "native_silver",
-        "sphalerite",
-    ]
-
-    // Melting powders
-    POWDERS.forEach(ore => {
-        datagen.heating(
-            null,
-            outputOf(IO_TYPE.FLUID, `tfc:metal/${global.ORE_TO_METAL[ore]}`, 5),
-            inputOf(IO_TYPE.ITEM, `tfc:powder/${ore}`, 1),
-            global.MELTING_POINTS[global.ORE_TO_METAL[ore]]
-        )
-            .id(`modpack:heating/powder/${ore}`)
-            .generate()
-    })
-
-    // Melting hanging signs
-    global.TOOL_METALS.forEach(metal => {
-
-        if (metal == "wrought_iron") {
-
-            datagen.heating(
-                null,
-                outputOf(IO_TYPE.FLUID, "tfc:metal/cast_iron", 4),
-                inputOf(IO_TYPE.ITEM_TAG, `modpack:hanging_signs/${metal}`, 1),
-                global.MELTING_POINTS[metal]
-            )
-                .id(`modpack:heating/hanging_sign/${metal}`)
-                .generate()
-
-        } else {
-
-            datagen.heating(
-                null,
-                outputOf(IO_TYPE.FLUID, `tfc:metal/${metal}`, 4),
-                inputOf(IO_TYPE.ITEM_TAG, `modpack:hanging_signs/${metal}`, 1),
-                global.MELTING_POINTS[metal]
-            )
-                .id(`modpack:heating/hanging_sign/${metal}`)
-                .generate()
-        }
-
-    })
-
     let COPPER_ITEMS = [
         { tag: `modpack:copper_shingles`, fluid_amount: 50, id: `modpack:heating/melting/copper_shingles` },
         { tag: `modpack:copper_shingle_stairs`, fluid_amount: 25, id: `modpack:heating/melting/copper_shingle_stairs` },

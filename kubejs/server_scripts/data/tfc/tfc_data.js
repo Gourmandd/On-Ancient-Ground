@@ -16,7 +16,4 @@ ServerEvents.generateData("last", event => {
         `#modpack:copper_blocks`,
         `#modpack:copper_shutters`
     ], 1080, 2.857).setMetal(true).generate()
-
-    datagen.itemHeat(`#modpack:axles`, 1535, 2.857).setMetal(true).generate()
-    datagen.itemHeat(`#modpack:hanging_signs`, 1535, 2.857).setMetal(true).generate()
 })

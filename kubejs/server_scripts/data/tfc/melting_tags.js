@@ -9,27 +9,7 @@ const COPPER_STATES = [
     "oxidized" + "_",
 ]
 
-const SIGN_METALS = [
-    "bronze",
-    "bismuth_bronze",
-    "black_bronze",
-    "copper",
-    "wrought_iron",
-    "steel",
-    "black_steel",
-    "red_steel",
-    "blue_steel"
-]
-
 ServerEvents.tags("item", event => {
-
-    global.TOOL_METALS.forEach(metal => {
-        global.OVERWORLD_WOOD_TYPES.forEach(wood => {
-            event.add(`modpack:hanging_signs/${metal}`, `${global.WOOD_TYPE_TO_MOD[wood]}:wood/hanging_sign/${metal}/${wood}`)
-            event.add("modpack:bladed_axles", `${global.WOOD_TYPE_TO_MOD[wood]}:wood/bladed_axle/${wood}`)
-        })
-    })
-
     COPPER_STATES.forEach(state => {
         event.add(`modpack:copper_shingles`, [`create:${state}copper_shingles`, `create:waxed_${state}copper_shingles`])
         event.add(`modpack:copper_shingle_stairs`, `create:${state}copper_shingle_stairs`, `create:waxed_${state}copper_shingle_stairs`)
